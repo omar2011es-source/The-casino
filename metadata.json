@@ -1,0 +1,6 @@
+{
+  "name": "كازينو الألعاب",
+  "description": "لعبة مسابقات وأسئلة ثقافية وحسابية ورياضية للعب مع الأصدقاء",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
